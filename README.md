@@ -1,0 +1,1 @@
+This application works only for TicketNew as of now. It works by scraping the website data and checks for opened bookings. The app regularly checks for tickets in the background, hence give unrestricted background access to the application
